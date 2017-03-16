@@ -1,2 +1,2 @@
 Welcome to the ArrayApplication wiki!
-Enjoy VB :fu:
+Enjoy VB :fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu::fu:
